@@ -104,6 +104,12 @@ in
       feature.manyFiles = true;
       credential.helper = "manager";
 
+      # Git for Windows: atomic appends fail on some filesystems (e.g. network/WSL paths)
+      windows.appendAtomically = false;
+
+      # Use SSH for GitHub remotes cloned via HTTPS
+      url."git@github.com:".insteadOf = "https://github.com/";
+
       advice = {
         addIgnoredFile = false;
         statusHints = false;
