@@ -863,11 +863,11 @@
         "treefmt-nix": "treefmt-nix_6"
       },
       "locked": {
-        "lastModified": 1796022304,
-        "narHash": "sha256-xH0SrNBylwI3pBdeZCMl+otTTtKYHpWk3VBSOiVifbk=",
+        "lastModified": 1796025546,
+        "narHash": "sha256-+FKDPZP5pXAid+FsOnqCbKIbGNP29eTJ0KeabOVcdCc=",
         "owner": "anko9801",
         "repo": "nix-windows",
-        "rev": "417eef78d0d7cb3cfd78062276482ee3ec6eac94",
+        "rev": "e9c7c0432a16217be260cc8c3c5c23260b6a0115",
         "type": "github"
       },
       "original": {
